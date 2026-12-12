@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="sk" data-l="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SpendRadar – výdavky a príjmy, ktoré sa zapisujú samé</title>
+<meta name="title-sk" content="SpendRadar – výdavky a príjmy, ktoré sa zapisujú samé">
+<meta name="title-en" content="SpendRadar – expenses and income that record themselves">
+<meta name="description" content="Android appka, ktorá zapisuje platby a príjmy z notifikácií Google Pay a bankových aplikácií. Bez účtu, bez reklám, dáta len v telefóne. / An Android app that records payments and income from Google Pay and banking-app notifications. No account, no ads, data stays on your phone.">
+<link rel="canonical" href="https://nordlanelabs.github.io/">
+<link rel="icon" type="image/png" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SpendRadar">
+<meta property="og:title" content="SpendRadar – Free automatic expense tracker, no bank login">
+<meta property="og:description" content="Free Android expense and budget tracker that records card payments and bank transfers automatically from Google Wallet and banking app notifications. No bank login, no account, no cloud — data stays only on your phone.">
+<meta property="og:url" content="https://nordlanelabs.github.io/">
+<meta property="og:image" content="https://nordlanelabs.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpendRadar","operatingSystem":"Android","applicationCategory":"FinanceApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"url":"https://nordlanelabs.github.io/","downloadUrl":"https://play.google.com/store/apps/details?id=com.spendradar.app","author":{"@type":"Organization","name":"Nordlane Labs","email":"nordlane.labs@gmail.com"}}</script>
+<link rel="stylesheet" href="style.css">
+<script src="app.js"></script>
+</head>
+<body>
+
+<header><div class="wrap"><nav>
+  <a class="brand" href="index.html">💸 SpendRadar</a>
+  <a class="l" href="#features"><span data-lang="sk">Funkcie</span><span data-lang="en">Features</span></a>
+  <a class="l" href="#privacy"><span data-lang="sk">Súkromie</span><span data-lang="en">Privacy</span></a>
+  <a class="l" href="#start"><span data-lang="sk">Začíname</span><span data-lang="en">Get started</span></a>
+  <a class="l" href="#faq"><span data-lang="sk">Otázky</span><span data-lang="en">FAQ</span></a>
+  <a class="l" href="privacy.html"><span data-lang="sk">Zásady súkromia</span><span data-lang="en">Privacy policy</span></a>
+  <select class="lang" aria-label="Jazyk / Language"><option value="sk">SK / CS</option><option value="en">EN</option></select>
+</nav></div></header>
+
+<main class="wrap">
+
+<!-- ================================================================ hero -->
+<div class="hero">
+  <div>
+    <div data-lang="sk">
+      <h1>Výdavky a príjmy, ktoré sa zapisujú samé</h1>
+      <p class="lead">SpendRadar zachytí platbu z notifikácie Google Pay alebo tvojej bankovej aplikácie, zaradí ju do kategórie a zapíše výdavok či príjem. Ty už len sleduješ, kam peniaze idú.</p>
+      <div class="badges"><span>Bez reklám</span><span>Bez účtu a registrácie</span><span>Dáta len v telefóne</span><span>Bez poplatkov</span></div>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.spendradar.app">▶ Stiahnuť z Google Play</a><a class="btn o" href="#start">Ako začať</a><a class="btn o" href="#features">Čo vie</a>
+    </div>
+    <div data-lang="en">
+      <h1>Expenses and income that record themselves</h1>
+      <p class="lead">SpendRadar picks up a payment from a Google Pay or banking-app notification, puts it into a category and records the expense or income. You just watch where the money goes.</p>
+      <div class="badges"><span>No ads</span><span>No account, no sign-up</span><span>Data stays on your phone</span><span>No fees</span></div>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.spendradar.app">▶ Get it on Google Play</a><a class="btn o" href="#start">Get started</a><a class="btn o" href="#features">What it does</a>
+    </div>
+  </div>
+  <div class="phone" aria-hidden="true">
+    <div class="chips"><span class="chip">Google Pay</span><span class="chip"><span data-lang="sk">Banka</span><span data-lang="en">Bank app</span></span></div>
+    <div class="tot"><span data-lang="sk">December · výdavky</span><span data-lang="en">December · expenses</span></div>
+    <div class="amt">−412,30 €</div>
+    <div class="row"><span>Lidl<small><span data-lang="sk">Potraviny · Google Pay</span><span data-lang="en">Groceries · Google Pay</span></small></span><span class="neg">−23,40 €</span></div>
+    <div class="row"><span>Netflix<small><span data-lang="sk">Účty a predplatné · Tatra Visa</span><span data-lang="en">Bills &amp; subscriptions · Tatra Visa</span></small></span><span class="neg">−9,99 €</span></div>
+    <div class="row"><span><span data-lang="sk">Výplata</span><span data-lang="en">Salary</span><small><span data-lang="sk">Mzda · prichádzajúca platba</span><span data-lang="en">Salary · incoming payment</span></small></span><span class="pos">+1 200 €</span></div>
+    <div class="ask">
+      <b><span data-lang="sk">Platba z banky: Shell −45,00 €</span><span data-lang="en">Bank payment: Shell −45.00 €</span></b>
+      <span data-lang="sk">Pridať do výdavkov?</span><span data-lang="en">Add to expenses?</span>
+      <div class="yn"><span><span data-lang="sk">Áno</span><span data-lang="en">Yes</span></span><span><span data-lang="sk">Nie</span><span data-lang="en">No</span></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================================ features -->
+<section id="features">
+<div data-lang="sk">
+  <h2>Čo vie</h2>
+  <p class="lead">Menej prepisovania, viac prehľadu.</p>
+  <div class="grid">
+    <div class="card"><div class="ic">⚡</div><h3>Platby bez prepisovania</h3><p>Zaplatíš cez Google Pay a platba je v zozname skôr, než schováš telefón. Platba, ktorú ohlási Google Pay aj banka, sa zapíše len raz.</p></div>
+    <div class="card"><div class="ic">⇄</div><h3>Prichádzajúce aj odchádzajúce transakcie</h3><p>Appka rozumie aj notifikáciám bankových aplikácií: platbám kartou, odchádzajúcim a prichádzajúcim platbám aj vráteným peniazom. Predvolene sa najprv opýta jedným klepnutím Áno / Nie, alebo ich môže zapisovať sama. Nastaviť sa to dá pre každý typ zvlášť.</p></div>
+    <div class="card"><div class="ic">🏷️</div><h3>Kategórie, ktoré sa učia</h3><p>Obchodníci sa zaraďujú automaticky. Keď kategóriu zmeníš, appka si ju zapamätá pre obchodníka aj všetky jeho predajne. Neznámych obchodníkov môže, ak chceš, zaradiť AI.</p></div>
+    <div class="card"><div class="ic">✍️</div><h3>Ručné a pravidelné položky</h3><p>Hotovosť alebo niečo, čo notifikácia nezachytila, pridáš za pár sekúnd. Výplatu, nájom či predplatné nastavíš raz a opakujú sa samé.</p></div>
+    <div class="card"><div class="ic">📊</div><h3>Štatistiky a rozpočty</h3><p>Výdavky podľa kategórií, obchodníkov a kariet a porovnanie s predchádzajúcim obdobím. Mesačné rozpočty s upozornením pri 80 % a 100 %; appka ti ich vie navrhnúť podľa tvojich výdavkov.</p></div>
+    <div class="card"><div class="ic">🔖</div><h3>Štítky</h3><p>Označ platby štítkom, napríklad „Dovolenka 2026“, a hneď vidíš, koľko stála a za čo si míňal.</p></div>
+    <div class="card"><div class="ic">💱</div><h3>Viac mien</h3><p>Platby v cudzej mene sa prepočítajú do tvojej hlavnej meny kurzom z dňa platby.</p></div>
+    <div class="card"><div class="ic">👥</div><h3>Platobné kontakty a dlhy</h3><p>Rozdeľ platbu s niekým, kto má tiež SpendRadar. Spárujete sa QR kódom, bez registrácie. Prijatý podiel sa zapíše ako tvoj výdavok a dlh zaplatíš naskenovaním QR kódu. Správy medzi vami sú šifrované tak, že ich nikto iný neprečíta.</p></div>
+    <div class="card"><div class="ic">💳</div><h3>Účty a karty</h3><p>Pomenuj svoje karty (napr. „Tatra Visa“) a sleduj výdavky podľa karty alebo banky. Svoj účet (IBAN) môžeš dať kontaktom, aby ti dlh zaplatili jedným naskenovaním QR kódu.</p></div>
+    <div class="card"><div class="ic">📈</div><h3>Investície (Trading 212)</h3><p>Hodnota portfólia, jej vývoj a dividendy na jednom mieste. Appka účet len číta, nevie nič kúpiť ani predať.</p></div>
+    <div class="card"><div class="ic">🗂️</div><h3>Widget a zálohy</h3><p>Výdavky na ploche jedným pohľadom. Záloha do súboru, ktorý máš pod kontrolou, aj šifrovaná heslom, takže všetko prenesieš do nového telefónu.</p></div>
+    <div class="card"><div class="ic">🌍</div><h3>6 jazykov</h3><p>Slovenčina, čeština, angličtina, nemčina, francúzština a španielčina. Jazyk notifikácií každej bankovej aplikácie appka rozpozná sama.</p></div>
+  </div>
+</div>
+<div data-lang="en">
+  <h2>What it does</h2>
+  <p class="lead">Less retyping, more clarity.</p>
+  <div class="grid">
+    <div class="card"><div class="ic">⚡</div><h3>Payments without retyping</h3><p>Pay with Google Pay and the payment is in your list before you put the phone away. A payment announced by both Google Pay and your bank is recorded only once.</p></div>
+    <div class="card"><div class="ic">⇄</div><h3>Incoming and outgoing transactions</h3><p>The app understands banking-app notifications too: card payments, outgoing and incoming payments, and refunds. By default it asks first with one tap, Yes / No, or it can record them by itself. You can set this for each type separately.</p></div>
+    <div class="card"><div class="ic">🏷️</div><h3>Categories that learn</h3><p>Merchants are sorted automatically. When you change a category, the app remembers it for that merchant and all its branches. Unknown merchants can be sorted by AI, if you want.</p></div>
+    <div class="card"><div class="ic">✍️</div><h3>Manual and recurring items</h3><p>Cash, or something no notification caught, takes seconds to add. Set up your salary, rent or subscriptions once and they repeat by themselves.</p></div>
+    <div class="card"><div class="ic">📊</div><h3>Statistics and budgets</h3><p>Spending by category, merchant and card, compared with the previous period. Monthly budgets with alerts at 80 % and 100 %; the app can suggest them from your spending.</p></div>
+    <div class="card"><div class="ic">🔖</div><h3>Labels</h3><p>Label payments, for example “Holiday 2026”, and see right away what it cost and what you spent it on.</p></div>
+    <div class="card"><div class="ic">💱</div><h3>Multiple currencies</h3><p>Payments in a foreign currency are converted to your main currency at the exchange rate of the payment date.</p></div>
+    <div class="card"><div class="ic">👥</div><h3>Payment contacts and debts</h3><p>Split a payment with someone who also has SpendRadar. You pair with a QR code, no sign-up. An accepted share is recorded as your expense, and you pay a debt by scanning a QR code. Messages between you are encrypted so that nobody else can read them.</p></div>
+    <div class="card"><div class="ic">💳</div><h3>Accounts and cards</h3><p>Name your cards (e.g. “Tatra Visa”) and see your spending by card or by bank. Give your account (IBAN) to your contacts so they can pay you back with one QR scan.</p></div>
+    <div class="card"><div class="ic">📈</div><h3>Investments (Trading 212)</h3><p>Portfolio value, its history and dividends in one place. The app only reads the account; it cannot buy or sell anything.</p></div>
+    <div class="card"><div class="ic">🗂️</div><h3>Widget and backups</h3><p>Your spending on the home screen at a glance. Back up to a file you control, also encrypted with a password, and move everything to a new phone.</p></div>
+    <div class="card"><div class="ic">🌍</div><h3>6 languages</h3><p>English, Slovak, Czech, German, French and Spanish. The app recognises by itself which language each banking app writes its notifications in.</p></div>
+  </div>
+</div>
+</section>
+
+<!-- ================================================================ privacy -->
+<section id="privacy">
+<div data-lang="sk">
+  <h2>Tvoje peniaze, tvoja vec</h2>
+  <div class="grid g4">
+    <div class="card"><h3>Všetko v telefóne</h3><p>Platby, kategórie aj rozpočty sú uložené iba v tvojom telefóne. Žiadny účet, registrácia ani cloud.</p></div>
+    <div class="card"><h3>Čítajú sa len platobné aplikácie</h3><p>Notifikácie sa čítajú len z aplikácií, ktoré vyberieš (Google Pay a banky). Všetky ostatné sa hneď zahodia.</p></div>
+    <div class="card"><h3>Bez reklám a sledovania</h3><p>Žiadne reklamy, analytika ani sledovacie nástroje. Tvoje údaje nepredávame.</p></div>
+    <div class="card"><h3>O všetkom ostatnom rozhoduješ ty</h3><p>AI kategórie, anonymizovaná diagnostika aj platobné kontakty sú voliteľné. Kým ich nezapneš, z telefónu neodchádzajú žiadne tvoje údaje.</p></div>
+  </div>
+  <div class="note">
+    <p><b>AI kategórie:</b> pošle sa len názov obchodníka (napr. „Kaviareň U Mamuta“), aby sa určila kategória. Nikdy suma, karta, dátum ani tvoje meno; prevody ľuďom sa neposielajú vôbec.</p>
+    <p><b>Anonymizovaná diagnostika:</b> pomáha appke rozpoznávať viac bánk. Posiela sa text notifikácie z platobnej aplikácie, z ktorého sa najprv odstránia čísla (sumy, karty, účty, dátumy), mená ľudí, telefónne čísla a e-maily, a to, čo s ňou appka urobila. Ide len na server vývojára, nie do Googlu ani do AI.</p>
+    <p>Obe funkcie kedykoľvek vypneš v Nastaveniach. Všetko podrobne nájdeš v <a href="privacy.html">zásadách ochrany súkromia</a>.</p>
+  </div>
+</div>
+<div data-lang="en">
+  <h2>Your money, your business</h2>
+  <div class="grid g4">
+    <div class="card"><h3>Everything on your phone</h3><p>Payments, categories and budgets are stored only on your phone. No account, no sign-up, no cloud.</p></div>
+    <div class="card"><h3>Only payment apps are read</h3><p>Notifications are read only from the apps you choose (Google Pay and your banks). All others are thrown away right away.</p></div>
+    <div class="card"><h3>No ads, no tracking</h3><p>No ads, analytics or tracking tools. We do not sell your data.</p></div>
+    <div class="card"><h3>Everything else is your choice</h3><p>AI categories, anonymised diagnostics and payment contacts are optional. Until you switch them on, none of your data leaves the phone.</p></div>
+  </div>
+  <div class="note">
+    <p><b>AI categories:</b> only the merchant name is sent (e.g. “Café U Mamuta”), to find its category. Never the amount, card, date or your name; transfers to people are not sent at all.</p>
+    <p><b>Anonymised diagnostics:</b> help the app recognise more banks. What is sent is the text of a payment-app notification with numbers (amounts, cards, accounts, dates), names of people, phone numbers and e-mails removed first, plus what the app did with it. It goes only to the developer's server, not to Google and not to the AI.</p>
+    <p>You can switch both off at any time in Settings. All the details are in the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</div>
+</section>
+
+<!-- ================================================================ get started -->
+<section id="start">
+<div data-lang="sk">
+  <h2>Začni za pár minút</h2>
+  <p class="lead">Sprievodca v appke ťa prevedie krokmi. Každý sa dá preskočiť a dokončiť neskôr.</p>
+  <ol class="steps">
+    <li><h3><a href="https://play.google.com/store/apps/details?id=com.spendradar.app">Nainštaluj appku z Google Play</a>, vyber jazyk a menu</h3><p>Funguje na Androide (iPhone nedovoľuje aplikáciám čítať notifikácie iných aplikácií). Pri prvom spustení vyberieš jazyk a hlavnú menu, alebo obnovíš zálohu zo starého telefónu.</p></li>
+    <li><h3>Povoľ čítanie notifikácií</h3><p>V nastaveniach Androidu zapni SpendRadar a vráť sa tlačidlom Späť. Android vždy napíše, že appka môže čítať všetky notifikácie, no čítajú sa len platobné aplikácie, ktoré vyberieš v ďalšom kroku.</p></li>
+    <li><h3>Vyber platobné aplikácie</h3><p>Appka sama nájde Google Pay a bankové aplikácie v tvojom telefóne. Ďalšie pridáš do zoznamu. Jazyk ich notifikácií sa rozpozná automaticky.</p></li>
+    <li><h3>Vyber, ako zapisovať platby a transakcie</h3><p>Odporúčame transakcie z banky najprv potvrdiť (Áno / Nie v upozornení), alebo nechaj všetko zapisovať samo. Nastaviť sa to dá aj zvlášť pre platby kartou, odchádzajúce a prichádzajúce platby. Platby cez Google Pay sa pridajú vždy samé.</p></li>
+    <li><h3>Nenechaj appku zaspať</h3><p>Niektoré telefóny uspávajú aplikácie na pozadí a platba by sa potom nemusela zachytiť. Appka ti ukáže, čo presne zapnúť na tvojom telefóne. Spotreba batérie sa prakticky nezmení.</p></li>
+    <li><h3>Voliteľne: AI kategórie a diagnostika</h3><p>AI zaradí neznámych obchodníkov do kategórií, anonymizovaná diagnostika pomáha zlepšovať rozpoznávanie platieb. Pred zapnutím diagnostiky ti appka presne ukáže, čo sa posiela. Oboje kedykoľvek vypneš v Nastaveniach.</p></li>
+    <li><h3>Plať ako doteraz</h3><p>Odporúčame Google Pay: tieto platby sa zapíšu hneď a bez pýtania. Čo všetko appka ešte vie, nájdeš v Menu → Čo appka vie, aj s ukážkou krok za krokom.</p></li>
+  </ol>
+</div>
+<div data-lang="en">
+  <h2>Start in a few minutes</h2>
+  <p class="lead">The guide in the app takes you through the steps. Each one can be skipped and finished later.</p>
+  <ol class="steps">
+    <li><h3><a href="https://play.google.com/store/apps/details?id=com.spendradar.app">Install the app from Google Play</a>, choose language and currency</h3><p>It works on Android (iPhone does not let apps read other apps' notifications). On first start you choose the language and your main currency, or restore a backup from your old phone.</p></li>
+    <li><h3>Allow reading notifications</h3><p>In Android settings, switch on SpendRadar and come back with the Back button. Android always says that the app can read all notifications, but only the payment apps you choose in the next step are read.</p></li>
+    <li><h3>Choose your payment apps</h3><p>The app finds Google Pay and the banking apps on your phone by itself. You can add others to the list. The language of their notifications is detected automatically.</p></li>
+    <li><h3>Choose how to record payments and transactions</h3><p>We recommend confirming bank transactions first (Yes / No in a notification), or let everything be recorded by itself. You can also set it separately for card payments, outgoing and incoming payments. Google Pay payments are always added automatically.</p></li>
+    <li><h3>Keep the app awake</h3><p>Some phones put apps in the background to sleep, and a payment might then not be caught. The app shows you exactly what to switch on for your phone. Battery use practically does not change.</p></li>
+    <li><h3>Optional: AI categories and diagnostics</h3><p>AI sorts unknown merchants into categories; anonymised diagnostics help improve payment recognition. Before diagnostics are switched on, the app shows you exactly what is sent. You can switch both off at any time in Settings.</p></li>
+    <li><h3>Pay as usual</h3><p>We recommend Google Pay: those payments are recorded right away and without asking. Everything else the app can do is in Menu → What the app can do, with step-by-step demos.</p></li>
+  </ol>
+</div>
+</section>
+
+<!-- ================================================================ FAQ -->
+<section id="faq">
+<div data-lang="sk">
+  <h2>Časté otázky</h2>
+  <details><summary>Kde sú uložené moje dáta?</summary><p>Iba v tvojom telefóne. Appka nemá účty ani server s tvojimi platbami. Zálohu si robíš sám exportom do súboru (Nastavenia → Záloha).</p></details>
+  <details><summary>Vidí appka môj bankový účet?</summary><p>Nie. SpendRadar nie je banka, nemá prístup k tvojmu účtu, nevykonáva platby a nepýta si žiadne prihlasovacie údaje do banky. Len číta notifikácie, ktoré ti banka aj tak zobrazí.</p></details>
+  <details><summary>Prečo appka potrebuje prístup k notifikáciám?</summary><p>Z notifikácie o platbe vyčíta obchodníka, sumu, menu a kartu. Notifikácie iných než vybraných platobných aplikácií sa hneď zahodia a nikam sa neukladajú. Bez tohto prístupu môžeš výdavky pridávať ručne.</p></details>
+  <details><summary>Čo sa posiela AI?</summary><p>Len ak ju zapneš: názov obchodníka z platby kartou, aby sa určila kategória. Žiadne sumy, karty, dátumy ani mená; prevody ľuďom sa neposielajú vôbec. Bez AI appka zaraďuje podľa vlastného zoznamu a tvojich opráv.</p></details>
+  <details><summary>Čo je anonymizovaná diagnostika?</summary><p>Voliteľná pomoc pri zlepšovaní appky. Posiela sa text notifikácie z platobnej aplikácie bez osobných údajov a to, ako ho appka spracovala. Notifikácie z aplikácií na správy a e-maily sa neposielajú nikdy. Keď diagnostiku vypneš, neodoslané záznamy sa z telefónu vymažú.</p></details>
+  <details><summary>Funguje to s mojou bankou?</summary><p>Appka rozpozná Google Pay a bežné formáty notifikácií bankových aplikácií v mnohých jazykoch. Banka však musí o platbe poslať notifikáciu. Ak tvoja banka píše notifikácie nezvyčajne, napíš nám (Menu → Kontaktuj nás) a platbu zatiaľ pridaj ručne.</p></details>
+  <details><summary>Platba sa nezapísala. Čo s tým?</summary><p>Skontroluj, či má appka prístup k notifikáciám, či je tvoja banková aplikácia vybraná medzi platobnými aplikáciami a či telefón appku neuspáva. Všetko to prejdeš v Nastavenia → Sprievodca nastavením. Prijaté notifikácie a to, ako ich appka pochopila, nájdeš v Nastavenia → Záznam oznámení; ak chceš, môžeš nám ho poslať.</p></details>
+  <details><summary>Mám iPhone. Bude to fungovať?</summary><p>Nie. iOS nedovoľuje aplikáciám čítať notifikácie iných aplikácií, preto je SpendRadar len pre Android.</p></details>
+  <details><summary>Ako prenesiem dáta do nového telefónu?</summary><p>V starom telefóne exportuj zálohu (Nastavenia → Záloha), súbor prenes a v novom telefóne ho obnov hneď na úvodnej obrazovke. Prenesú sa platby, kategórie, rozpočty, štítky a nastavenia vrátane voľby AI. Platobné kontakty a dlhy prenesie len šifrovaná záloha „Exportovať všetko (šifrované)“.</p></details>
+  <details><summary>Ako funguje delenie platby s niekým iným?</summary><p>Obaja potrebujete SpendRadar. Jeden ukáže QR kód, druhý ho naskenuje, bez registrácie aj bez telefónneho čísla. Platbu potom rozdelíš klepnutím na ňu → Rozdeliť. Správy medzi vami sú šifrované end-to-end, server ich nevie prečítať a po doručení sa zmažú.</p></details>
+  <details><summary>Stojí appka niečo?</summary><p>Nie. Bez reklám, bez predplatného a bez platených funkcií.</p></details>
+  <details><summary>Ako vymažem svoje dáta?</summary><p>Jednotlivé platby zmažeš v appke, všetko naraz odinštalovaním appky alebo v nastaveniach Androidu (Aplikácie → SpendRadar → Úložisko → Vymazať údaje). Údaje platobných kontaktov na serveri zmažeš v Menu → Platobné kontakty → Zmazať moje dáta zo servera.</p></details>
+</div>
+<div data-lang="en">
+  <h2>FAQ</h2>
+  <details><summary>Where is my data stored?</summary><p>Only on your phone. The app has no accounts and no server holding your payments. You make backups yourself by exporting to a file (Settings → Backup).</p></details>
+  <details><summary>Can the app see my bank account?</summary><p>No. SpendRadar is not a bank, has no access to your account, makes no payments and never asks for your banking login. It only reads the notifications your bank shows you anyway.</p></details>
+  <details><summary>Why does the app need notification access?</summary><p>It reads the merchant, amount, currency and card from a payment notification. Notifications from apps other than the payment apps you chose are thrown away right away and not stored anywhere. Without this access you can add expenses manually.</p></details>
+  <details><summary>What is sent to the AI?</summary><p>Only if you switch it on: the merchant name of a card payment, to find its category. No amounts, cards, dates or names; transfers to people are not sent at all. Without AI the app sorts merchants with its own list and your corrections.</p></details>
+  <details><summary>What are anonymised diagnostics?</summary><p>Optional help to improve the app. What is sent is the text of a payment-app notification with personal data removed, and how the app handled it. Notifications from messaging and e-mail apps are never sent. When you switch diagnostics off, records not sent yet are deleted from the phone.</p></details>
+  <details><summary>Does it work with my bank?</summary><p>The app recognises Google Pay and common banking-app notification formats in many languages. Your bank does have to send a notification about the payment. If your bank words its notifications unusually, write to us (Menu → Contact us) and add the payment manually in the meantime.</p></details>
+  <details><summary>A payment was not recorded. What now?</summary><p>Check that the app has notification access, that your banking app is among the chosen payment apps and that the phone does not put the app to sleep. Settings → Setup guide takes you through all of it. The notifications received and how the app understood them are in Settings → Notification log; you can send it to us if you want.</p></details>
+  <details><summary>I have an iPhone. Will it work?</summary><p>No. iOS does not let apps read other apps' notifications, so SpendRadar is Android only.</p></details>
+  <details><summary>How do I move my data to a new phone?</summary><p>On the old phone export a backup (Settings → Backup), move the file and restore it on the new phone right on the welcome screen. Payments, categories, budgets, labels and settings, including your AI choice, come with it. Payment contacts and debts come only with the encrypted backup “Export all (encrypted)”.</p></details>
+  <details><summary>How does splitting a payment with someone work?</summary><p>You both need SpendRadar. One shows a QR code, the other scans it; no sign-up and no phone number. Then tap a payment → Split. Messages between you are end-to-end encrypted; the server cannot read them and deletes them once delivered.</p></details>
+  <details><summary>Does the app cost anything?</summary><p>No. No ads, no subscription and no paid features.</p></details>
+  <details><summary>How do I delete my data?</summary><p>Delete single payments in the app, or everything at once by uninstalling the app or in Android settings (Apps → SpendRadar → Storage → Clear data). Payment-contact data on the server you delete in Menu → Payment contacts → Delete my data from the server.</p></details>
+</div>
+</section>
+
+</main>
+
+<footer><div class="wrap">
+  <span data-lang="sk">SpendRadar · Nordlane Labs · Nie je produktom žiadnej banky ani spoločnosti Google. · Kontakt: <a href="mailto:nordlane.labs@gmail.com">nordlane.labs@gmail.com</a> · <a href="https://play.google.com/store/apps/details?id=com.spendradar.app">Google Play</a> · <a href="privacy.html">Zásady súkromia</a></span>
+  <span data-lang="en">SpendRadar · Nordlane Labs · Not a product of any bank or of Google. · Contact: <a href="mailto:nordlane.labs@gmail.com">nordlane.labs@gmail.com</a> · <a href="https://play.google.com/store/apps/details?id=com.spendradar.app">Google Play</a> · <a href="privacy.html">Privacy policy</a></span>
+</div></footer>
+
+</body>
+</html>
